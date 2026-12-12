@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christopher Slug-Lindner – Gemeinderat für Villach</title>
+<meta name="description" content="Christopher Slug-Lindner, Gemeinderat der Stadt Villach (SPÖ Villach). Zuhören, kümmern und anpacken – direkt Termin vereinbaren oder Anliegen einbringen.">
+<meta property="og:title" content="Christopher Slug-Lindner – Gemeinderat für Villach">
+<meta property="og:description" content="Zuhören, kümmern, anpacken. Gemeinderat und Stadtteilvorsitzender in Villach-Manhattan.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://slug.at/">
+<meta property="og:image" content="https://slug.at/img/christopher-interview.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23D7141A'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='28' text-anchor='middle' fill='%23FFD200'%3ECS%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --rot:#D7141A; --rot-dunkel:#A50F14; --gelb:#FFD200; --gelb-hell:#FFF4C2;
+    --weiss:#FFFFFF; --tinte:#1D1D1F; --grau:#5B5B60; --linie:#ECE7E1; --creme:#FBF8F4;
+    --radius:14px; --max:1120px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;color:var(--tinte);background:var(--weiss);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+  a{color:var(--rot)}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+  h1,h2,h3{line-height:1.15;letter-spacing:-.01em}
+  h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+  .eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--rot);margin-bottom:10px}
+  .lead{font-size:19px;color:var(--grau);max-width:640px}
+  section{padding:88px 0;scroll-margin-top:64px}
+
+  /* Navigation */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:saturate(1.4) blur(8px);border-bottom:1px solid var(--linie)}
+  header.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-weight:800;color:var(--tinte);text-decoration:none;display:flex;align-items:center;gap:10px}
+  .brand .dot{width:30px;height:30px;border-radius:8px;background:var(--rot);color:var(--gelb);display:grid;place-items:center;font-size:13px;font-weight:800}
+  nav ul{display:flex;gap:26px;list-style:none}
+  nav a{color:var(--tinte);text-decoration:none;font-weight:600;font-size:15px}
+  nav a:hover{color:var(--rot)}
+  .menu-btn{display:none;background:none;border:0;font-size:26px;cursor:pointer;color:var(--tinte)}
+  @media (max-width:820px){
+    nav ul{display:none;position:absolute;top:64px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--linie)}
+    nav ul.open{display:flex}
+    nav li a{display:block;padding:14px 24px;border-top:1px solid var(--linie)}
+    .menu-btn{display:block}
+  }
+
+  /* Buttons */
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid transparent;cursor:pointer;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-gelb{background:var(--gelb);color:var(--tinte)}
+  .btn-gelb:hover{background:#ffdc33}
+  .btn-rot{background:var(--rot);color:#fff}
+  .btn-rot:hover{background:var(--rot-dunkel)}
+  .btn-ghost{border-color:rgba(255,255,255,.7);color:#fff}
+  .btn-ghost:hover{background:rgba(255,255,255,.12)}
+  .btn-outline{border-color:var(--rot);color:var(--rot);background:#fff}
+
+  /* Hero */
+  .hero{background:var(--rot);color:#fff;padding:0;position:relative;overflow:hidden}
+  .hero::after{content:"";position:absolute;right:-120px;bottom:-160px;width:520px;height:520px;border-radius:50%;background:var(--rot-dunkel);opacity:.55}
+  .hero .wrap{display:grid;grid-template-columns:1.25fr .75fr;gap:48px;align-items:center;padding-top:88px;padding-bottom:96px;position:relative;z-index:1}
+  .hero .tag{display:inline-block;background:var(--gelb);color:var(--tinte);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:6px;margin-bottom:22px}
+  .hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;margin-bottom:18px}
+  .hero h1 span{color:var(--gelb)}
+  .hero p{font-size:20px;max-width:560px;opacity:.95;margin-bottom:32px}
+  .hero .actions{display:flex;flex-wrap:wrap;gap:12px}
+  .portrait{aspect-ratio:4/5;border-radius:24px;background:var(--rot-dunkel);border:6px solid var(--gelb);display:grid;place-items:center;color:var(--gelb);font-size:96px;font-weight:800;box-shadow:0 24px 60px rgba(0,0,0,.25);overflow:hidden}
+  .portrait img{width:100%;height:100%;object-fit:cover}
+  .wahl{background:var(--gelb);color:var(--tinte);font-weight:700;text-align:center;padding:14px 24px;font-size:16px}
+  @media (max-width:820px){
+    .hero .wrap{grid-template-columns:1fr;padding-top:56px;padding-bottom:64px}
+    .portrait{max-width:260px;font-size:72px}
+  }
+
+  /* Über mich */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .about p+p{margin-top:16px}
+  .facts{list-style:none;display:grid;gap:14px}
+  .facts li{background:var(--creme);border:1px solid var(--linie);border-radius:var(--radius);padding:18px 20px;display:flex;gap:14px;align-items:flex-start}
+  .facts .ic{flex:none;width:36px;height:36px;border-radius:10px;background:var(--rot);color:var(--gelb);display:grid;place-items:center;font-weight:800}
+  .facts b{display:block}
+  .facts span{color:var(--grau);font-size:15px}
+  @media (max-width:820px){.about{grid-template-columns:1fr;gap:32px}}
+
+  /* Themen */
+  #themen{background:var(--creme)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:40px}
+  .card{background:#fff;border-radius:var(--radius);padding:30px 26px;border-top:6px solid var(--rot);box-shadow:0 1px 0 var(--linie),0 10px 30px rgba(0,0,0,.04)}
+  .card .num{font-size:14px;font-weight:800;color:var(--rot);letter-spacing:.1em}
+  .card h3{font-size:24px;margin:8px 0 12px}
+  .card p{color:var(--grau)}
+  .card ul{margin-top:14px;padding-left:0;list-style:none}
+  .card li{padding:6px 0 6px 26px;position:relative;font-size:15.5px}
+  .card li::before{content:"";position:absolute;left:0;top:13px;width:12px;height:12px;border-radius:3px;background:var(--gelb)}
+  @media (max-width:900px){.cards{grid-template-columns:1fr}}
+
+  /* Termine */
+  .book{background:var(--rot);color:#fff;border-radius:20px;padding:40px}
+  .book h3{font-size:28px;margin-bottom:12px}
+  .book p{opacity:.95;margin-bottom:26px}
+
+  .kontakt-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px;margin-top:36px;align-items:start}
+  @media (max-width:900px){.kontakt-grid{grid-template-columns:1fr}.book{padding:30px}}
+
+  /* Kontakt */
+  #kontakt{background:var(--creme)}
+  form{background:#fff;border:1px solid var(--linie);border-radius:20px;padding:32px;display:grid;gap:16px;}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  label{font-weight:700;font-size:14px;display:block;margin-bottom:6px}
+  input,select,textarea{width:100%;font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #D9D3CC;border-radius:10px;background:#fff;color:var(--tinte)}
+  input:focus,select:focus,textarea:focus{outline:none;border-color:var(--rot);box-shadow:0 0 0 3px rgba(215,20,26,.12)}
+  textarea{min-height:140px;resize:vertical}
+  .hint{font-size:13.5px;color:var(--grau)}
+  .check{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14.5px}
+  .check input{width:auto;margin-top:4px}
+  @media (max-width:640px){.row{grid-template-columns:1fr}form{padding:22px}}
+
+  /* Footer & Impressum */
+  footer{background:var(--tinte);color:#d6d6d6;padding:48px 0;font-size:15px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+  footer a{color:#fff}
+  footer .links{display:flex;gap:20px}
+  #impressum{background:#fff;padding:72px 0}
+  #impressum .wrap{max-width:820px}
+  #impressum h2{font-size:30px}
+  #impressum h3{font-size:18px;margin:28px 0 8px}
+  #impressum p,#impressum li{color:#3a3a3d;font-size:15.5px}
+  #impressum ul{padding-left:20px;margin-top:6px}
+  details summary{cursor:pointer;font-weight:700;color:var(--rot);list-style:none}
+  details summary::-webkit-details-marker{display:none}
+
+  .brand-name{font-size:16px}
+  @media (max-width:520px){.brand-name{display:none}}
+  .liebe{background:#fff;text-align:center;padding:34px 24px 0}
+  #mitmachen{background:var(--rot);color:#fff}
+  #mitmachen .eyebrow{color:var(--gelb)}
+  #mitmachen .lead{color:#fff;opacity:.92}
+  #mitmachen form{color:var(--tinte);margin-top:36px}
+  .mit-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+  .mit-opts label{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15.5px;border:1.5px solid #D9D3CC;border-radius:12px;padding:14px 16px;margin:0;cursor:pointer;background:#fff}
+  .mit-opts input{width:auto;accent-color:var(--rot)}
+  .mit-opts label:has(input:checked){border-color:var(--rot);background:#FFF1F1}
+  .liebe img{height:54px;width:auto;margin:0 auto}
+  .about-foto{border-radius:24px;overflow:hidden;border:6px solid var(--gelb);box-shadow:0 18px 50px rgba(0,0,0,.12);max-height:640px}
+  .about-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+  .cards{grid-template-columns:repeat(4,1fr)!important;gap:18px!important}
+  .card{padding:26px 22px!important}
+  .card h3{font-size:20px!important}
+  .card p{font-size:15.5px}
+  @media (max-width:1000px){.cards{grid-template-columns:repeat(2,1fr)!important}}
+  @media (max-width:600px){.cards{grid-template-columns:1fr!important}}
+  .versprechen{background:var(--gelb);text-align:center;padding:80px 0}
+  .versprechen .wrap{max-width:820px}
+  .versprechen blockquote{font-size:clamp(30px,5vw,50px);font-weight:800;line-height:1.12;margin:6px 0 22px}
+  .versprechen blockquote span{color:var(--rot)}
+  .versprechen p{font-size:19px;max-width:640px;margin:0 auto}
+  .versprechen .sig{margin-top:18px;font-weight:700}
+  .footer-logos{display:flex;gap:18px;align-items:center}
+  .footer-logos img{height:40px;width:auto;background:#fff;border-radius:8px;padding:6px 10px}
+  .meldung{position:fixed;inset:0;z-index:100;background:rgba(29,29,31,.55);display:grid;place-items:center;padding:24px;animation:fade .2s ease}
+  .meldung[hidden]{display:none}
+  .m-box{background:#fff;border-radius:22px;max-width:440px;width:100%;padding:36px 32px 30px;text-align:center;border-top:8px solid var(--gelb);box-shadow:0 30px 80px rgba(0,0,0,.3);animation:pop .25s ease}
+  .m-icon{width:64px;height:64px;border-radius:50%;color:#fff;font-size:34px;font-weight:800;display:grid;place-items:center;margin:0 auto 16px}
+  .m-box h3{font-size:24px;margin-bottom:10px}
+  .m-box p{color:var(--grau);margin-bottom:24px}
+  @keyframes fade{from{opacity:0}to{opacity:1}}
+  @keyframes pop{from{transform:scale(.92);opacity:0}to{transform:none;opacity:1}}
+  button[disabled]{opacity:.7;cursor:wait}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="img/spoe-manhattan.png" alt="SPÖ Villach Manhattan" style="height:38px;width:auto"><span class="brand-name">Christopher Slug-Lindner</span></a>
+    <nav>
+      <button class="menu-btn" aria-label="Menü öffnen" aria-expanded="false" onclick="toggleMenu(this)">☰</button>
+      <ul id="menu">
+        <li><a href="#ueber-mich">Über mich</a></li>
+        <li><a href="#themen">Themen</a></li>
+        <li><a href="#kontakt">Termin &amp; Anliegen</a></li>
+        <li><a href="#mitmachen">Mitmachen</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <img src="img/spoe-manhattan-weiss.png" alt="SPÖ Villach Manhattan" style="height:64px;width:auto;margin-bottom:22px">
+        <br><span class="tag">Gemeinderat · Stadtteilvorsitzender Manhattan</span>
+        <h1>Zuhören. Kümmern.<br><span>Anpacken!</span></h1>
+        <p>Ich bin Christopher Slug-Lindner – Gemeinderat der Stadt Villach und Stadtteilvorsitzender in Manhattan. Gemeinsam mit Bürgermeister Günther Albel und der SPÖ Villach setze ich mich dafür ein, dass etwas weitergeht.</p>
+        <div class="actions">
+          <a class="btn btn-gelb" href="https://calendar.app.google/gWnag7qzfihmJWAq8" target="_blank" rel="noopener" onclick="terminHinweis()">Termin mit mir vereinbaren →</a>
+          <a class="btn btn-ghost" href="#anliegen">Anliegen einbringen</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <img src="img/christopher-portrait.jpg" alt="Christopher Slug-Lindner im Interview beim Ball des CHS Villach">
+      </div>
+    </div>
+  </section>
+  <div class="liebe"><img src="img/villachliebe.png" alt="#villachliebe"></div>
+
+  <!-- ÜBER MICH -->
+  <section id="ueber-mich">
+    <div class="wrap about">
+      <div>
+        <span class="eyebrow">Über mich</span>
+        <h2>Verwurzelt. Vor Ort. Ansprechbar.</h2>
+        <p class="lead">Durch meine Verwurzelung in Manhattan weiß ich genau, was gebraucht wird – und das bringe ich in den Gemeinderat.</p>
+        <p style="margin-top:20px">Politik beginnt für mich vor der Haustüre: bei Hausbesuchen, Pensionistennachmittagen und persönlichen Gesprächen. Als Gemeinderat der Stadt Villach und Stadtteilvorsitzender in Manhattan bin ich direkt vor Ort und persönlich ansprechbar.</p>
+        <p>Gemeinsam mit Bürgermeister Günther Albel und dem Team der SPÖ Villach setze ich mich mit voller Kraft für unsere Stadt ein – und dafür, dass die Anliegen aus Manhattan gehört werden.</p>
+      </div>
+      <div>
+        <ul class="facts">
+          <li><span class="ic">1</span><div><b>Gemeinderat der Stadt Villach</b><span>Im Einsatz für die Anliegen der Villacherinnen und Villacher.</span></div></li>
+          <li><span class="ic">2</span><div><b>Stadtteilvorsitzender Manhattan</b><span>Direkt vor Ort und persönlich ansprechbar.</span></div></li>
+          <li><span class="ic">3</span><div><b>SPÖ Villach</b><span>Im Team mit Bürgermeister Günther Albel.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- THEMEN -->
+  <section id="themen">
+    <div class="wrap">
+      <span class="eyebrow">Meine Themen</span>
+      <h2>Dafür packe ich an!</h2>
+      <p class="lead">Acht Schwerpunkte, ein Anspruch: Politik, die man im Alltag spürt.</p>
+      <div class="cards">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>Wohnen &amp; Lebensqualität</h3>
+          <p>Schnellere Vergabe von Gemeindewohnungen, konsequente Sanierungen und gutes Wohnen. Damit den Menschen mehr zum Leben bleibt.</p>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>Soziales &amp; Zusammenhalt</h3>
+          <p>Niemanden zurücklassen. Einsamkeit bekämpfen, ältere Menschen unterstützen und Begegnungen schaffen. Weil Zusammenhalt dort beginnt, wo Menschen füreinander da sind.</p>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>Unser Villach-Manhattan</h3>
+          <p>Saubere Straßen, sichere Wege, gepflegte Grünflächen und lebendige Nachbarschaften. Als Stadtteilvorsitzender bin ich direkt vor Ort und persönlich ansprechbar.</p>
+        </article>
+        <article class="card">
+          <div class="num">04</div>
+          <h3>Kinder, Jugend &amp; Bildung</h3>
+          <p>Gute Bildungschancen, sichere Schulwege, attraktive Spielplätze und mehr Freizeitmöglichkeiten. Kinder und Jugendliche brauchen Platz zum Entfalten.</p>
+        </article>
+        <article class="card">
+          <div class="num">05</div>
+          <h3>Sicherheit &amp; Zusammenleben</h3>
+          <p>Sichere Stadtteile, klare Regeln und gegenseitiger Respekt. Jeder soll sich in seiner Nachbarschaft wohlfühlen und sicher bewegen können.</p>
+        </article>
+        <article class="card">
+          <div class="num">06</div>
+          <h3>Vereine &amp; Ehrenamt</h3>
+          <p>Ob Sport, Brauchtum oder soziale Einrichtungen: Unsere Vereine halten die Gesellschaft zusammen. Dieses Engagement verdient Unterstützung und Wertschätzung.</p>
+        </article>
+        <article class="card">
+          <div class="num">07</div>
+          <h3>Umwelt &amp; Nachhaltigkeit</h3>
+          <p>Mehr Grünflächen, weniger Bodenversiegelung und eine saubere Stadt. Nachhaltige Lösungen, die unsere Lebensqualität verbessern.</p>
+        </article>
+        <article class="card">
+          <div class="num">08</div>
+          <h3>Bürgernähe &amp; Mitbestimmung</h3>
+          <p>Politik beginnt für mich vor der Haustüre. Bei Hausbesuchen, Pensionistennachmittagen oder persönlichen Gesprächen. Ich höre zu, nehme Anliegen ernst und bleibe dran.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VERSPRECHEN -->
+  <section class="versprechen">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--tinte)">Mein Versprechen</span>
+      <blockquote>Nicht nur reden.<br><span>Zuhören, kümmern und anpacken!</span></blockquote>
+      <p>Ich kann nicht jedes Problem sofort lösen. Aber jedes Anliegen verdient Aufmerksamkeit, und ich setze mich dafür ein, dass etwas weitergeht.</p>
+      <p class="sig">– Christopher Slug-Lindner</p>
+    </div>
+  </section>
+
+  <!-- TERMIN & ANLIEGEN -->
+  <section id="kontakt">
+    <div class="wrap">
+      <span class="eyebrow">Termin &amp; Anliegen</span>
+      <h2>Reden wir miteinander.</h2>
+      <p class="lead">Vereinbaren Sie direkt einen persönlichen Termin oder schicken Sie mir Ihr Anliegen. Jede Nachricht landet direkt bei mir.</p>
+      <div class="kontakt-grid">
+        <div class="book">
+          <h3>Termin vereinbaren</h3>
+          <p>Wählen Sie in meinem Kalender einen freien Zeitpunkt, der Ihnen passt. Sie bekommen eine Bestätigung per E-Mail.</p>
+          <a class="btn btn-gelb" href="https://calendar.app.google/gWnag7qzfihmJWAq8" target="_blank" rel="noopener" onclick="terminHinweis()">Freie Termine ansehen →</a>
+          <p class="hint" style="color:#fff;opacity:.85;margin:18px 0 0">Die Buchung läuft über Google Kalender.</p>
+        </div>
+        <form id="anliegen" onsubmit="return sendForm(event)" style="position:relative">
+          <input type="text" class="honig" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+          <h3 style="font-size:24px">Anliegen einbringen</h3>
+          <div class="row">
+            <div><label for="name">Name</label><input id="name" required autocomplete="name"></div>
+            <div><label for="email">E-Mail</label><input id="email" type="email" required autocomplete="email"></div>
+          </div>
+          <div class="row">
+            <div><label for="tel">Telefon <span class="hint">(optional)</span></label><input id="tel" type="tel" autocomplete="tel"></div>
+            <div><label for="bereich">Thema</label>
+              <select id="bereich">
+                <option>Wohnen &amp; Lebensqualität</option><option>Soziales &amp; Zusammenhalt</option><option>Unser Villach-Manhattan</option><option>Kinder, Jugend &amp; Bildung</option><option>Sicherheit &amp; Zusammenleben</option><option>Vereine &amp; Ehrenamt</option><option>Umwelt &amp; Nachhaltigkeit</option><option>Bürgernähe &amp; Mitbestimmung</option><option>Sonstiges</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="nachricht">Ihr Anliegen</label>
+            <textarea id="nachricht" required placeholder="Worum geht es? Wo genau?"></textarea>
+          </div>
+          <label class="check"><input type="checkbox" required> Ich bin einverstanden, dass meine Angaben zur Bearbeitung meines Anliegens verwendet werden (siehe Datenschutz).</label>
+          <div><button class="btn btn-rot" type="submit">Anliegen senden →</button></div>
+          <p class="hint">Ihre Nachricht wird direkt an mich übermittelt. Alternativ erreichen Sie mich unter <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- MITMACHEN -->
+  <section id="mitmachen">
+    <div class="wrap">
+      <span class="eyebrow">Mitmachen</span>
+      <h2>Pack mit an!</h2>
+      <p class="lead">Gemeinsam bewegen wir mehr. Wenn Sie bei uns mitarbeiten möchten, melden Sie sich – jede helfende Hand zählt, egal wie viel Zeit Sie haben.</p>
+      <form id="mitmach-form" onsubmit="return sendMit(event)" style="position:relative">
+        <input type="text" class="honig" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+        <div>
+          <label>Wobei möchten Sie mithelfen?</label>
+          <div class="mit-opts">
+            <label><input type="checkbox" value="Hausbesuche"> Hausbesuche</label>
+            <label><input type="checkbox" value="Flyer verteilen"> Flyer verteilen</label>
+            <label><input type="checkbox" value="Hauptplatzaktionen"> Hauptplatzaktionen</label>
+            <label><input type="checkbox" value="Veranstaltungen"> Veranstaltungen</label>
+            <label><input type="checkbox" value="Mitarbeit im Stadtteil"> Mitarbeit im Stadtteil</label>
+          </div>
+        </div>
+        <div class="row">
+          <div><label for="m-name">Name</label><input id="m-name" required autocomplete="name"></div>
+          <div><label for="m-email">E-Mail</label><input id="m-email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="row">
+          <div><label for="m-tel">Telefon <span class="hint">(optional)</span></label><input id="m-tel" type="tel" autocomplete="tel"></div>
+          <div><label for="m-zeit">Wann haben Sie Zeit? <span class="hint">(optional)</span></label><input id="m-zeit" placeholder="z. B. abends, am Wochenende"></div>
+        </div>
+        <div>
+          <label for="m-nachricht">Ein paar Worte zu Ihnen <span class="hint">(optional)</span></label>
+          <textarea id="m-nachricht" style="min-height:100px"></textarea>
+        </div>
+        <label class="check"><input type="checkbox" required> Ich bin einverstanden, dass meine Angaben zur Kontaktaufnahme für die Mitarbeit verwendet werden (siehe Datenschutz).</label>
+        <div><button class="btn btn-rot" type="submit">Ich mache mit →</button></div>
+        <p class="hint" id="m-fehler" style="color:var(--rot);font-weight:700" hidden>Bitte wählen Sie mindestens einen Bereich aus.</p>
+        <p class="hint">Ihre Anmeldung wird direkt an mich übermittelt.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- IMPRESSUM -->
+  <section id="impressum">
+    <div class="wrap">
+      <details>
+        <summary><h2 style="display:inline">Impressum &amp; Datenschutz <span style="font-size:18px">▾</span></h2></summary>
+
+        <h3>Medieninhaber und Herausgeber</h3>
+        <p>Christopher Slug-Lindner, SPÖ Manhattan<br>Kaiser-Josef-Platz 3/1<br>9500 Villach, Österreich<br>E-Mail: <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a></p>
+
+        <h3>Offenlegung gemäß § 25 Mediengesetz</h3>
+        <p>Diese Website dient der persönlichen und politischen Information, der Darstellung meiner Tätigkeiten sowie der Veröffentlichung von gesellschaftlichen, kommunalpolitischen und persönlichen Standpunkten.</p>
+
+        <h3>Datenschutz</h3>
+        <p>Verantwortlicher für die Verarbeitung personenbezogener Daten im Sinne der Datenschutz-Grundverordnung (DSGVO) ist Christopher Slug-Lindner.</p>
+        <p>Personenbezogene Daten werden zur Bereitstellung der Website, zur Kommunikation und zur Bearbeitung von Anfragen auf Grundlage der geltenden datenschutzrechtlichen Bestimmungen verarbeitet.</p>
+        <p>Die über die Formulare dieser Website gesendeten Angaben (Anliegen und Mitmach-Anmeldungen) werden über den Dienst FormSubmit (formsubmit.co) per E-Mail an mich weitergeleitet und ausschließlich zur Bearbeitung Ihrer Anfrage verwendet. Die Terminbuchung erfolgt über Google Kalender.</p>
+
+        <h3>Digitale Dienste und künstliche Intelligenz</h3>
+        <p>Zur Erstellung, Gestaltung, Verwaltung und Organisation von Inhalten werden unter anderem folgende digitale Dienste eingesetzt:</p>
+        <ul>
+          <li>Google-Dienste, insbesondere Google Kalender</li>
+          <li>Canva</li>
+          <li>KI-gestützte Anwendungen, insbesondere ChatGPT, Claude usw.</li>
+        </ul>
+        <p>Die redaktionelle Verantwortung für veröffentlichte Inhalte liegt beim Medieninhaber.</p>
+
+        <h3>Cookies und externe Dienste</h3>
+        <p>Technisch nicht notwendige Cookies sowie einwilligungspflichtige externe Dienste werden erst nach ausdrücklicher Zustimmung aktiviert. Eine erteilte Einwilligung kann jederzeit widerrufen werden.</p>
+
+        <h3>Betroffenenrechte</h3>
+        <p>Betroffene Personen haben nach Maßgabe der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch.</p>
+        <p>Beschwerden können an die Österreichische Datenschutzbehörde (<a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>) gerichtet werden.</p>
+
+        <h3>Urheberrecht</h3>
+        <p>Die veröffentlichten Inhalte, Bilder, Grafiken und Texte unterliegen, soweit gesetzlich geschützt, dem Urheberrecht. Rechte Dritter bleiben unberührt.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-logos"><img src="img/spoe-manhattan.png" alt="SPÖ Villach Manhattan"><img src="img/villachliebe.png" alt="#villachliebe"></div>
+    <div>© 2026 Christopher Slug-Lindner · Gemeinderat der Stadt Villach · SPÖ Villach</div>
+    <div class="links">
+      <a href="#kontakt">Termin &amp; Anliegen</a>
+      <a href="#mitmachen">Mitmachen</a>
+      <a href="#impressum" onclick="document.querySelector('#impressum details').open=true">Impressum &amp; Datenschutz</a>
+    </div>
+  </div>
+</footer>
+
+<div id="meldung" class="meldung" hidden role="dialog" aria-modal="true" aria-labelledby="m-titel" onclick="if(event.target===this)meldungZu()">
+  <div class="m-box">
+    <div class="m-icon">✓</div>
+    <h3 id="m-titel"></h3>
+    <p></p>
+    <button class="btn btn-rot" onclick="meldungZu()">Alles klar</button>
+  </div>
+</div>
+
+<script>
+  function toggleMenu(btn){
+    var m = document.getElementById('menu');
+    var open = m.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open);
+  }
+  document.querySelectorAll('#menu a').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('menu').classList.remove('open'); });
+  });
+  var ZIEL = 'https://formsubmit.co/ajax/christopher.slug@gmail.com';
+  function wert(id){ return document.getElementById(id).value.trim(); }
+  function senden(form, daten, titel, text){
+    if (form.querySelector('.honig').value) return false;
+    var btn = form.querySelector('button[type=submit]'), alt = btn.innerHTML;
+    btn.disabled = true; btn.innerHTML = 'Wird gesendet …';
+    daten._template = 'table'; daten._captcha = 'false';
+    fetch(ZIEL, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(daten)})
+      .then(function(r){ return r.json().then(function(j){ if(!r.ok || String(j.success)!=='true') throw new Error(j.message||'Fehler'); }); })
+      .then(function(){ form.reset(); meldung(true, titel, text); })
+      .catch(function(){ meldung(false, 'Das hat leider nicht geklappt', 'Ihre Nachricht konnte gerade nicht übermittelt werden. Bitte versuchen Sie es gleich noch einmal oder schreiben Sie direkt an christopher.slug@gmail.com.'); })
+      .finally(function(){ btn.disabled = false; btn.innerHTML = alt; });
+    return false;
+  }
+  function sendForm(e){
+    e.preventDefault();
+    var d = {'_subject':'Neues Anliegen über slug.at: '+wert('bereich'), 'Name':wert('name'), 'E-Mail':wert('email'), 'Telefon':wert('tel')||'–', 'Thema':wert('bereich'), 'Anliegen':wert('nachricht'), '_replyto':wert('email')};
+    return senden(e.target, d, 'Danke, Ihr Anliegen ist angekommen!', 'Ihre Nachricht wurde erfolgreich an mich übermittelt. Ich melde mich so bald wie möglich bei Ihnen. – Christopher Slug-Lindner');
+  }
+  function sendMit(e){
+    e.preventDefault();
+    var h = Array.prototype.map.call(document.querySelectorAll('.mit-opts input:checked'), function(i){return i.value;});
+    document.getElementById('m-fehler').hidden = h.length>0;
+    if (!h.length) return false;
+    var d = {'_subject':'Neue Mitmach-Anmeldung über slug.at: '+h.join(', '), 'Name':wert('m-name'), 'E-Mail':wert('m-email'), 'Telefon':wert('m-tel')||'–', 'Möchte mithelfen bei':h.join(', '), 'Zeit':wert('m-zeit')||'–', 'Nachricht':wert('m-nachricht')||'–', '_replyto':wert('m-email')};
+    return senden(e.target, d, 'Danke fürs Mitanpacken!', 'Ihre Anmeldung wurde erfolgreich übermittelt. Ich melde mich bald bei Ihnen, um alles Weitere zu besprechen. – Christopher Slug-Lindner');
+  }
+  function meldung(ok, titel, text){
+    var m = document.getElementById('meldung');
+    m.querySelector('.m-icon').textContent = ok ? '✓' : '!';
+    m.querySelector('.m-icon').style.background = ok ? '#1E9E4A' : 'var(--rot)';
+    m.querySelector('h3').textContent = titel;
+    m.querySelector('p').textContent = text;
+    m.hidden = false; m.querySelector('button').focus();
+  }
+  function meldungZu(){ document.getElementById('meldung').hidden = true; }
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') meldungZu(); });
+  function terminHinweis(){
+    setTimeout(function(){ meldung(true, 'Ihr Kalender öffnet sich', 'Die Terminbuchung läuft in einem neuen Fenster über Google Kalender. Sobald Sie dort einen Termin gewählt haben, bekommen Sie eine Bestätigung per E-Mail – und ich bekomme Ihren Termin automatisch in meinen Kalender.'); }, 400);
+  }
+</script>
+</body>
+</html>

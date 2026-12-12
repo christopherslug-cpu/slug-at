@@ -330,7 +330,8 @@
             <label for="nachricht">Ihr Anliegen</label>
             <textarea id="nachricht" required placeholder="Worum geht es? Wo genau?"></textarea>
           </div>
-          <label class="check"><input type="checkbox" required> Ich willige ausdrücklich ein, dass meine Angaben – auch solche, aus denen meine politische Meinung hervorgehen kann – zur Bearbeitung meines Anliegens verarbeitet und, soweit dafür erforderlich, an zuständige Stellen weitergeleitet werden. Ich kann diese Einwilligung jederzeit widerrufen (siehe <a href="#impressum" class="ds-link">Datenschutzerklärung</a>).</label>
+          <label class="check"><input type="checkbox" required> <span>Ich willige ausdrücklich ein, dass meine Angaben – auch solche, aus denen meine politische Meinung hervorgehen kann – zur Bearbeitung meines Anliegens verarbeitet und, soweit dafür erforderlich, an zuständige Stellen weitergeleitet werden. Ich kann diese Einwilligung jederzeit widerrufen (siehe <a href="#impressum" class="ds-link">Datenschutzerklärung</a>).</span></label>
+          <label class="check"><input type="checkbox" id="a-info"> <span><b>Freiwillig:</b> Ich möchte außerdem Informationen zu Wahlkämpfen, Veranstaltungen und politischer Arbeit von Christopher Slug-Lindner und der SPÖ Villach erhalten (z.&nbsp;B. per E-Mail, Telefon oder Post). Dafür dürfen meine Angaben auch für diese Werbe- und Parteizwecke verwendet werden. Ich kann das jederzeit widerrufen und die Löschung meiner Daten verlangen.</span></label>
           <div><button class="btn btn-rot" type="submit">Anliegen senden →</button></div>
           <p class="hint">Ihre Nachricht wird direkt an mich übermittelt. Alternativ erreichen Sie mich unter <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>.</p>
         </form>
@@ -368,7 +369,8 @@
           <label for="m-nachricht">Ein paar Worte zu Ihnen <span class="hint">(optional)</span></label>
           <textarea id="m-nachricht" style="min-height:100px"></textarea>
         </div>
-        <label class="check"><input type="checkbox" required> Ich willige ausdrücklich ein, dass meine Angaben – auch solche, aus denen meine politische Meinung hervorgehen kann – zur Kontaktaufnahme für die Mitarbeit verarbeitet werden. Ich kann diese Einwilligung jederzeit widerrufen (siehe <a href="#impressum" class="ds-link">Datenschutzerklärung</a>).</label>
+        <label class="check"><input type="checkbox" required> <span>Ich willige ausdrücklich ein, dass meine Angaben – auch solche, aus denen meine politische Meinung hervorgehen kann – zur Kontaktaufnahme für die Mitarbeit verarbeitet werden. Ich kann diese Einwilligung jederzeit widerrufen (siehe <a href="#impressum" class="ds-link">Datenschutzerklärung</a>).</span></label>
+        <label class="check"><input type="checkbox" id="m-info"> <span><b>Freiwillig:</b> Ich möchte außerdem Informationen zu Wahlkämpfen, Veranstaltungen und politischer Arbeit von Christopher Slug-Lindner und der SPÖ Villach erhalten (z.&nbsp;B. per E-Mail, Telefon oder Post). Dafür dürfen meine Angaben auch für diese Werbe- und Parteizwecke verwendet werden. Ich kann das jederzeit widerrufen und die Löschung meiner Daten verlangen.</span></label>
         <div><button class="btn btn-rot" type="submit">Ich mache mit →</button></div>
         <p class="hint" id="m-fehler" style="color:var(--rot);font-weight:700" hidden>Bitte wählen Sie mindestens einen Bereich aus.</p>
         <p class="hint">Ihre Anmeldung wird direkt an mich übermittelt.</p>
@@ -404,20 +406,24 @@
         <h3>4. Formulare „Anliegen einbringen“ und „Mitmachen“</h3>
         <p>Wenn Sie eines der Formulare absenden, werden Ihre Angaben (Name, E-Mail-Adresse, freiwillig Telefonnummer, Thema bzw. gewünschte Mithilfe, Zeitangaben und Ihre Nachricht) verarbeitet, um Ihr Anliegen zu bearbeiten bzw. Sie für eine Mitarbeit zu kontaktieren. Da sich aus diesen Angaben unter Umständen Rückschlüsse auf Ihre politische Meinung ziehen lassen, erfolgt die Verarbeitung ausschließlich auf Grundlage Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO), die Sie durch Setzen des Häkchens im Formular erteilen.</p>
         <p>Für die technische Übermittlung nutze ich den Dienst Web3Forms (web3forms.com), der Ihre Angaben per E-Mail an mein Postfach weiterleitet. Dabei werden die Daten auch auf Servern von Web3Forms verarbeitet, die sich außerhalb der EU befinden können. Mein E-Mail-Postfach wird bei Google (Gmail) geführt; Anbieter für Nutzer in Europa ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
-        <p>Ihre Angaben werden nicht für andere Zwecke verwendet. Soweit es zur Bearbeitung Ihres Anliegens erforderlich ist, leite ich sie an die dafür zuständigen Stellen weiter – etwa an den Magistrat der Stadt Villach, an zuständige Mitglieder des Gemeinderats oder der Stadtregierung oder an das Team der SPÖ Villach – und nur in dem Umfang, der dafür notwendig ist. Eine Weitergabe zu Werbezwecken findet nicht statt. Ich lösche sie, sobald Ihr Anliegen erledigt ist bzw. Sie nicht mehr für eine Mitarbeit kontaktiert werden möchten, spätestens jedoch ein Jahr nach dem letzten Kontakt, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, etwa per E-Mail an <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>.</p>
+        <p>Ohne Ihre gesonderte Einwilligung (siehe Punkt 5) werden Ihre Angaben nicht für andere Zwecke verwendet. Soweit es zur Bearbeitung Ihres Anliegens erforderlich ist, leite ich sie an die dafür zuständigen Stellen weiter – etwa an den Magistrat der Stadt Villach, an zuständige Mitglieder des Gemeinderats oder der Stadtregierung oder an das Team der SPÖ Villach – und nur in dem Umfang, der dafür notwendig ist. Ich lösche sie, sobald Ihr Anliegen erledigt ist bzw. Sie nicht mehr für eine Mitarbeit kontaktiert werden möchten, spätestens jedoch ein Jahr nach dem letzten Kontakt, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, etwa per E-Mail an <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>.</p>
 
-        <h3>5. Kontakt per E-Mail</h3>
+        <h3>5. Werbe- und Parteizwecke (Wahlkämpfe, Zusendungen)</h3>
+        <p>Wenn Sie im Formular zusätzlich das freiwillige Häkchen für Informationen zu Wahlkämpfen, Veranstaltungen und politischer Arbeit setzen, verwende ich Ihre Angaben (Name, E-Mail-Adresse, Telefonnummer und gegebenenfalls Ihr Themeninteresse) auch für Werbe- und Parteizwecke. Dazu gehören insbesondere Informationen und Einladungen im Rahmen von Wahlkämpfen sowie Zusendungen per E-Mail, Telefon oder Post. Zu diesem Zweck können Ihre Angaben auch an die SPÖ Villach weitergegeben und von ihr verwendet werden.</p>
+        <p>Rechtsgrundlage ist Ihre ausdrückliche Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO sowie § 174 TKG 2021 für Zusendungen per E-Mail). Die Einwilligung ist freiwillig; ohne sie wird Ihr Anliegen bzw. Ihre Mitmach-Anmeldung genauso bearbeitet. Sie können die Einwilligung jederzeit widerrufen und die Löschung Ihrer Daten beantragen, etwa per E-Mail an <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>. Nach einem Widerruf erhalten Sie keine weiteren Zusendungen, und Ihre Daten werden für diese Zwecke gelöscht. Ohne Widerruf speichere ich sie für diese Zwecke höchstens bis zum Ende der laufenden Funktionsperiode des Gemeinderats.</p>
+
+        <h3>6. Kontakt per E-Mail</h3>
         <p>Wenn Sie mir direkt eine E-Mail schreiben, verarbeite ich Ihre Angaben zur Beantwortung Ihrer Nachricht (Art. 6 Abs. 1 lit. f DSGVO; soweit Ihre Nachricht Rückschlüsse auf Ihre politische Meinung zulässt, Art. 9 Abs. 2 lit. e DSGVO, da Sie diese Angaben selbst an mich übermitteln). Für die Speicherdauer gilt Punkt 4 entsprechend.</p>
 
-        <h3>6. Terminbuchung über Google Kalender</h3>
+        <h3>7. Terminbuchung über Google Kalender</h3>
         <p>Für die Vereinbarung persönlicher Termine verlinke ich auf die Terminbuchungsseite von Google Kalender. Erst wenn Sie diesen Link anklicken, werden Sie auf eine Seite der Google Ireland Limited weitergeleitet; dort gelten die <a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener">Datenschutzbestimmungen von Google</a>. Die bei der Buchung angegebenen Daten (z. B. Name, E-Mail-Adresse, gewählter Termin) erhalte ich zur Durchführung des Termins (Art. 6 Abs. 1 lit. b DSGVO). Für die Speicherdauer gilt Punkt 4 entsprechend.</p>
 
-        <h3>7. Ihre Rechte</h3>
+        <h3>8. Ihre Rechte</h3>
         <p>Sie haben nach Maßgabe der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch gegen Verarbeitungen auf Grundlage berechtigter Interessen (Art. 21). Eine erteilte Einwilligung können Sie jederzeit widerrufen (Art. 7 Abs. 3 DSGVO); die Rechtmäßigkeit der bis dahin erfolgten Verarbeitung bleibt davon unberührt.</p>
         <p>Wenn Sie der Ansicht sind, dass die Verarbeitung Ihrer Daten gegen das Datenschutzrecht verstößt, können Sie sich bei der Österreichischen Datenschutzbehörde beschweren: Barichgasse 40–42, 1030 Wien, <a href="https://www.dsb.gv.at" target="_blank" rel="noopener">www.dsb.gv.at</a>.</p>
         <p>Eine automatisierte Entscheidungsfindung oder Profilbildung findet nicht statt.</p>
 
-        <h3>8. Digitale Dienste und künstliche Intelligenz</h3>
+        <h3>9. Digitale Dienste und künstliche Intelligenz</h3>
         <p>Zur Erstellung, Gestaltung, Verwaltung und Organisation von Inhalten werden unter anderem folgende digitale Dienste eingesetzt:</p>
         <ul>
           <li>Google-Dienste, insbesondere Google Kalender</li>
@@ -482,7 +488,7 @@
   }
   function sendForm(e){
     e.preventDefault();
-    var d = {'subject':'Neues Anliegen über slug.at: '+wert('bereich'), 'Name':wert('name'), 'E-Mail':wert('email'), 'Telefon':wert('tel')||'–', 'Thema':wert('bereich'), 'Anliegen':wert('nachricht'), 'replyto':wert('email')};
+    var d = {'subject':'Neues Anliegen über slug.at: '+wert('bereich'), 'Name':wert('name'), 'E-Mail':wert('email'), 'Telefon':wert('tel')||'–', 'Thema':wert('bereich'), 'Anliegen':wert('nachricht'), 'Einwilligung Wahlkampf-/Parteiinfos':document.getElementById('a-info').checked?'JA':'nein', 'replyto':wert('email')};
     return senden(e.target, d, 'Danke, Ihr Anliegen ist angekommen!', 'Ihre Nachricht wurde erfolgreich an mich übermittelt. Ich melde mich so bald wie möglich bei Ihnen. – Christopher Slug-Lindner');
   }
   function sendMit(e){
@@ -490,7 +496,7 @@
     var h = Array.prototype.map.call(document.querySelectorAll('.mit-opts input:checked'), function(i){return i.value;});
     document.getElementById('m-fehler').hidden = h.length>0;
     if (!h.length) return false;
-    var d = {'subject':'Neue Mitmach-Anmeldung über slug.at: '+h.join(', '), 'Name':wert('m-name'), 'E-Mail':wert('m-email'), 'Telefon':wert('m-tel')||'–', 'Möchte mithelfen bei':h.join(', '), 'Zeit':wert('m-zeit')||'–', 'Nachricht':wert('m-nachricht')||'–', 'replyto':wert('m-email')};
+    var d = {'subject':'Neue Mitmach-Anmeldung über slug.at: '+h.join(', '), 'Name':wert('m-name'), 'E-Mail':wert('m-email'), 'Telefon':wert('m-tel')||'–', 'Möchte mithelfen bei':h.join(', '), 'Zeit':wert('m-zeit')||'–', 'Nachricht':wert('m-nachricht')||'–', 'Einwilligung Wahlkampf-/Parteiinfos':document.getElementById('m-info').checked?'JA':'nein', 'replyto':wert('m-email')};
     return senden(e.target, d, 'Danke fürs Mitanpacken!', 'Ihre Anmeldung wurde erfolgreich übermittelt. Ich melde mich bald bei Ihnen, um alles Weitere zu besprechen. – Christopher Slug-Lindner');
   }
   function meldung(ok, titel, text){

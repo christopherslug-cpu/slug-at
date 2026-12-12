@@ -451,7 +451,7 @@
   function senden(form, daten, titel, text){
     if (form.querySelector('.honig').value) return false;
     var btn = form.querySelector('button[type=submit]'), alt = btn.innerHTML;
-    btn.disabled = true; btn.innerHTML = 'Wird gesendet …';
+    btn.disabled = true; btn.innerHTML = 'Wird gesendet … bitte kurz warten';
     daten._template = 'table'; daten._captcha = 'false';
     fetch(ZIEL, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(daten)})
       .then(function(r){ return r.json().then(function(j){ if(!r.ok || String(j.success)!=='true') throw new Error(j.message||'Fehler'); }); })

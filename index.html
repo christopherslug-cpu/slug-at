@@ -403,7 +403,7 @@
 
         <h3>4. Formulare „Anliegen einbringen“ und „Mitmachen“</h3>
         <p>Wenn Sie eines der Formulare absenden, werden Ihre Angaben (Name, E-Mail-Adresse, freiwillig Telefonnummer, Thema bzw. gewünschte Mithilfe, Zeitangaben und Ihre Nachricht) verarbeitet, um Ihr Anliegen zu bearbeiten bzw. Sie für eine Mitarbeit zu kontaktieren. Da sich aus diesen Angaben unter Umständen Rückschlüsse auf Ihre politische Meinung ziehen lassen, erfolgt die Verarbeitung ausschließlich auf Grundlage Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO), die Sie durch Setzen des Häkchens im Formular erteilen.</p>
-        <p>Für die technische Übermittlung nutze ich den Dienst FormSubmit (formsubmit.co), der Ihre Angaben per E-Mail an mein Postfach weiterleitet. Dabei werden die Daten auch auf Servern von FormSubmit verarbeitet, die sich außerhalb der EU befinden können. Mein E-Mail-Postfach wird bei Google (Gmail) geführt; Anbieter für Nutzer in Europa ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
+        <p>Für die technische Übermittlung nutze ich den Dienst Web3Forms (web3forms.com), der Ihre Angaben per E-Mail an mein Postfach weiterleitet. Dabei werden die Daten auch auf Servern von Web3Forms verarbeitet, die sich außerhalb der EU befinden können. Mein E-Mail-Postfach wird bei Google (Gmail) geführt; Anbieter für Nutzer in Europa ist die Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland.</p>
         <p>Ihre Angaben werden nicht für andere Zwecke verwendet. Soweit es zur Bearbeitung Ihres Anliegens erforderlich ist, leite ich sie an die dafür zuständigen Stellen weiter – etwa an den Magistrat der Stadt Villach, an zuständige Mitglieder des Gemeinderats oder der Stadtregierung oder an das Team der SPÖ Villach – und nur in dem Umfang, der dafür notwendig ist. Eine Weitergabe zu Werbezwecken findet nicht statt. Ich lösche sie, sobald Ihr Anliegen erledigt ist bzw. Sie nicht mehr für eine Mitarbeit kontaktiert werden möchten, spätestens jedoch ein Jahr nach dem letzten Kontakt, sofern keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Sie können Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen, etwa per E-Mail an <a href="mailto:christopher.slug@gmail.com">christopher.slug@gmail.com</a>.</p>
 
         <h3>5. Kontakt per E-Mail</h3>
@@ -465,13 +465,14 @@
   document.querySelectorAll('#menu a').forEach(function(a){
     a.addEventListener('click', function(){ document.getElementById('menu').classList.remove('open'); });
   });
-  var ZIEL = 'https://formsubmit.co/ajax/christopher.slug@gmail.com';
+  var ZIEL = 'https://api.web3forms.com/submit';
+  var W3F_KEY = '8212af77-569b-4c31-9dd4-41a837be9f2a';
   function wert(id){ return document.getElementById(id).value.trim(); }
   function senden(form, daten, titel, text){
     if (form.querySelector('.honig').value) return false;
     var btn = form.querySelector('button[type=submit]'), alt = btn.innerHTML;
-    btn.disabled = true; btn.innerHTML = 'Wird gesendet … bitte kurz warten';
-    daten._template = 'table'; daten._captcha = 'false';
+    btn.disabled = true; btn.innerHTML = 'Wird gesendet …';
+    daten.access_key = W3F_KEY; daten.from_name = 'Website slug.at';
     fetch(ZIEL, {method:'POST', headers:{'Content-Type':'application/json','Accept':'application/json'}, body:JSON.stringify(daten)})
       .then(function(r){ return r.json().then(function(j){ if(!r.ok || String(j.success)!=='true') throw new Error(j.message||'Fehler'); }); })
       .then(function(){ form.reset(); meldung(true, titel, text); })
@@ -481,7 +482,7 @@
   }
   function sendForm(e){
     e.preventDefault();
-    var d = {'_subject':'Neues Anliegen über slug.at: '+wert('bereich'), 'Name':wert('name'), 'E-Mail':wert('email'), 'Telefon':wert('tel')||'–', 'Thema':wert('bereich'), 'Anliegen':wert('nachricht'), '_replyto':wert('email')};
+    var d = {'subject':'Neues Anliegen über slug.at: '+wert('bereich'), 'Name':wert('name'), 'E-Mail':wert('email'), 'Telefon':wert('tel')||'–', 'Thema':wert('bereich'), 'Anliegen':wert('nachricht'), 'replyto':wert('email')};
     return senden(e.target, d, 'Danke, Ihr Anliegen ist angekommen!', 'Ihre Nachricht wurde erfolgreich an mich übermittelt. Ich melde mich so bald wie möglich bei Ihnen. – Christopher Slug-Lindner');
   }
   function sendMit(e){
@@ -489,7 +490,7 @@
     var h = Array.prototype.map.call(document.querySelectorAll('.mit-opts input:checked'), function(i){return i.value;});
     document.getElementById('m-fehler').hidden = h.length>0;
     if (!h.length) return false;
-    var d = {'_subject':'Neue Mitmach-Anmeldung über slug.at: '+h.join(', '), 'Name':wert('m-name'), 'E-Mail':wert('m-email'), 'Telefon':wert('m-tel')||'–', 'Möchte mithelfen bei':h.join(', '), 'Zeit':wert('m-zeit')||'–', 'Nachricht':wert('m-nachricht')||'–', '_replyto':wert('m-email')};
+    var d = {'subject':'Neue Mitmach-Anmeldung über slug.at: '+h.join(', '), 'Name':wert('m-name'), 'E-Mail':wert('m-email'), 'Telefon':wert('m-tel')||'–', 'Möchte mithelfen bei':h.join(', '), 'Zeit':wert('m-zeit')||'–', 'Nachricht':wert('m-nachricht')||'–', 'replyto':wert('m-email')};
     return senden(e.target, d, 'Danke fürs Mitanpacken!', 'Ihre Anmeldung wurde erfolgreich übermittelt. Ich melde mich bald bei Ihnen, um alles Weitere zu besprechen. – Christopher Slug-Lindner');
   }
   function meldung(ok, titel, text){

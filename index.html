@@ -201,7 +201,7 @@
   nav a{white-space:nowrap}
   @media (min-width:821px) and (max-width:1000px){nav ul{gap:16px}.brand-name{display:none}}
   #instagram{background:#fff}
-  .insta-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:32px}
+  .insta-grid{display:grid;grid-template-columns:repeat(var(--n,6),1fr);gap:10px;margin-top:32px}
   .insta-grid a{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--creme);display:block}
   .insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
   .insta-grid a:hover img{transform:scale(1.05)}
@@ -613,7 +613,11 @@
   (function(){
     var g=document.getElementById('insta-grid');
     fetch('https://feeds.behold.so/cxfAHOYIMIITaWxsdTXo').then(function(r){return r.json();}).then(function(j){
-      (j.posts||[]).slice(0,6).forEach(function(p){
+      var aus=['DfTyAKOjkVN','DfF6_ptR_Lp']; // ausgeblendete Beiträge (Instagram-Kürzel)
+      var posts=(j.posts||[]).filter(function(p){return !aus.some(function(k){return (p.permalink||'').indexOf(k)>-1;});}).slice(0,6);
+      if(!posts.length){g.style.display='none';return;}
+      g.style.setProperty('--n',Math.max(posts.length,3));
+      posts.forEach(function(p){
         var a=document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.rel='noopener';
         var img=document.createElement('img'); img.loading='lazy';
         img.src=(p.sizes&&p.sizes.medium&&p.sizes.medium.mediaUrl)||p.mediaUrl;

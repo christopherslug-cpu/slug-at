@@ -198,6 +198,14 @@
   .spoe-link{background:var(--creme);padding:56px 0;text-align:center}
   .spoe-link img{height:64px;width:auto;margin:0 auto 18px}
   .spoe-link p{color:var(--grau);max-width:560px;margin:0 auto 22px}
+  #instagram{background:#fff}
+  .insta-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:32px}
+  .insta-grid a{position:relative;aspect-ratio:1;border-radius:12px;overflow:hidden;background:var(--creme);display:block}
+  .insta-grid img{width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+  .insta-grid a:hover img{transform:scale(1.05)}
+  .insta-grid .typ{position:absolute;top:8px;right:8px;background:rgba(0,0,0,.6);color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:99px}
+  @media (max-width:900px){.insta-grid{grid-template-columns:repeat(3,1fr)}}
+  @media (max-width:480px){.insta-grid{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
@@ -210,6 +218,7 @@
       <ul id="menu">
         <li><a href="#ueber-mich">Über mich</a></li>
         <li><a href="#themen">Themen</a></li>
+        <li><a href="#instagram">Aktuell</a></li>
         <li><a href="#kontakt">Termin &amp; Anliegen</a></li>
         <li><a href="#mitmachen">Mitmachen</a></li>
       </ul>
@@ -352,6 +361,17 @@
     </div>
   </section>
 
+  <!-- INSTAGRAM -->
+  <section id="instagram">
+    <div class="wrap">
+      <span class="eyebrow">Aktuell auf Instagram</span>
+      <h2>Mitten im Leben. Mitten in Villach.</h2>
+      <p class="lead">Einblicke in meine Arbeit, persönliche Begegnungen und das, was mich bewegt.</p>
+      <div class="insta-grid" id="insta-grid" aria-live="polite"></div>
+      <p style="margin-top:24px"><a class="btn btn-outline" href="https://www.instagram.com/slugreflex" target="_blank" rel="noopener">Mehr auf Instagram @slugreflex →</a></p>
+    </div>
+  </section>
+
   <!-- TERMIN & ANLIEGEN -->
   <section id="kontakt">
     <div class="wrap">
@@ -470,7 +490,7 @@
         <p>Rechtsgrundlage ist mein berechtigtes Interesse an einer sicheren und funktionsfähigen Bereitstellung der Website (Art. 6 Abs. 1 lit. f DSGVO). Dabei können Daten in die USA übermittelt werden; GitHub stützt solche Übermittlungen auf Standardvertragsklauseln der EU-Kommission. Nähere Informationen finden Sie in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>.</p>
 
         <h3>3. Keine Cookies, kein Tracking</h3>
-        <p>Diese Website setzt keine Cookies und verwendet keine Analyse-, Tracking- oder Werbedienste. Schriften und Bilder werden direkt von dieser Website geladen; Inhalte von Drittanbietern werden nicht eingebettet.</p>
+        <p>Diese Website setzt keine Cookies und verwendet keine Analyse-, Tracking- oder Werbedienste. Schriften und Bilder werden direkt von dieser Website geladen. Einzige Ausnahme sind die Vorschaubilder meiner neuesten Instagram-Beiträge (siehe Punkt 10).</p>
 
         <h3>4. Formulare „Anliegen einbringen“ und „Mitmachen“</h3>
         <p>Wenn Sie eines der Formulare absenden, werden Ihre Angaben (Name, E-Mail-Adresse, freiwillig Telefonnummer, Thema bzw. gewünschte Mithilfe, Zeitangaben und Ihre Nachricht) verarbeitet, um Ihr Anliegen zu bearbeiten bzw. Sie für eine Mitarbeit zu kontaktieren. Da sich aus diesen Angaben unter Umständen Rückschlüsse auf Ihre politische Meinung ziehen lassen, erfolgt die Verarbeitung ausschließlich auf Grundlage Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a und Art. 9 Abs. 2 lit. a DSGVO), die Sie durch Setzen des Häkchens im Formular erteilen.</p>
@@ -500,6 +520,10 @@
           <li>KI-gestützte Anwendungen, insbesondere ChatGPT, Claude usw.</li>
         </ul>
         <p>Die redaktionelle Verantwortung für veröffentlichte Inhalte liegt beim Medieninhaber.</p>
+
+        <h3>10. Anzeige meiner Instagram-Beiträge (Behold)</h3>
+        <p>Im Bereich „Aktuell auf Instagram“ zeige ich Vorschaubilder meiner neuesten Beiträge auf Instagram (@slugreflex). Die Bilder und Beitragsdaten werden über den Dienst Behold (behold.so) bereitgestellt und beim Aufruf der Seite direkt von dessen Servern (feeds.behold.so, behold.pictures) geladen. Dabei werden technisch notwendig Ihre IP-Adresse sowie Browser- und Geräteinformationen an Behold übermittelt; die Server können sich außerhalb der EU befinden. Es werden keine Cookies gesetzt und keine Inhalte direkt von Instagram geladen. Erst wenn Sie auf ein Bild klicken, gelangen Sie zu Instagram; dort gelten die <a href="https://privacycenter.instagram.com/policy" target="_blank" rel="noopener">Datenschutzbestimmungen von Instagram (Meta Platforms Ireland Limited)</a>.</p>
+        <p>Rechtsgrundlage ist mein berechtigtes Interesse an einer aktuellen Darstellung meiner politischen Arbeit (Art. 6 Abs. 1 lit. f DSGVO). Nähere Informationen finden Sie in der <a href="https://behold.so/privacy" target="_blank" rel="noopener">Datenschutzerklärung von Behold</a>.</p>
 
         <h3>Urheberrecht und Bildrechte</h3>
         <p>Die veröffentlichten Inhalte, Bilder, Grafiken und Texte unterliegen, soweit gesetzlich geschützt, dem Urheberrecht. Rechte Dritter bleiben unberührt. Eine Verwendung ist nur mit Zustimmung des Medieninhabers zulässig.</p>
@@ -584,6 +608,21 @@
     setTimeout(function(){ meldung(true, 'Ihr Kalender öffnet sich', 'Die Terminbuchung läuft in einem neuen Fenster über Google Kalender. Sobald Sie dort einen Termin gewählt haben, bekommen Sie eine Bestätigung per E-Mail – und ich bekomme Ihren Termin automatisch in meinen Kalender.'); }, 400);
   }
   document.querySelectorAll('.ds-link').forEach(function(a){ a.addEventListener('click', function(){ document.querySelector('#impressum details').open = true; }); });
+  (function(){
+    var g=document.getElementById('insta-grid');
+    fetch('https://feeds.behold.so/cxfAHOYIMIITaWxsdTXo').then(function(r){return r.json();}).then(function(j){
+      (j.posts||[]).slice(0,6).forEach(function(p){
+        var a=document.createElement('a'); a.href=p.permalink; a.target='_blank'; a.rel='noopener';
+        var img=document.createElement('img'); img.loading='lazy';
+        img.src=(p.sizes&&p.sizes.medium&&p.sizes.medium.mediaUrl)||p.mediaUrl;
+        img.alt=((p.prunedCaption||'Instagram-Beitrag von Christopher Slug-Lindner').split('\n')[0]).slice(0,120);
+        a.appendChild(img);
+        var t=p.mediaType==='VIDEO'?(p.isReel?'▶ Reel':'▶ Video'):(p.mediaType==='CAROUSEL_ALBUM'?'Album':'');
+        if(t){var s=document.createElement('span'); s.className='typ'; s.textContent=t; a.appendChild(s);}
+        g.appendChild(a);
+      });
+    }).catch(function(){ g.style.display='none'; });
+  })();
 </script>
 </body>
 </html>

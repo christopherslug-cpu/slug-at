@@ -128,7 +128,8 @@
   footer{background:var(--tinte);color:#d6d6d6;padding:48px 0;font-size:15px}
   footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
   footer a{color:#fff}
-  footer .links{display:flex;gap:20px}
+  footer .links{display:flex;flex-wrap:wrap;gap:12px 20px}
+  footer .links a{white-space:nowrap}
   #impressum{background:#fff;padding:72px 0}
   #impressum .wrap{max-width:820px}
   #impressum h2{font-size:30px}
@@ -140,7 +141,6 @@
 
   .brand-name{font-size:16px}
   @media (max-width:520px){.brand-name{display:none}}
-  .liebe{background:#fff;text-align:center;padding:34px 24px 0}
   #mitmachen{background:var(--rot);color:#fff}
   #mitmachen .eyebrow{color:var(--gelb)}
   #mitmachen .lead{color:#fff;opacity:.92}
@@ -149,7 +149,6 @@
   .mit-opts label{display:flex;gap:10px;align-items:center;font-weight:600;font-size:15.5px;border:1.5px solid #D9D3CC;border-radius:12px;padding:14px 16px;margin:0;cursor:pointer;background:#fff}
   .mit-opts input{width:auto;accent-color:var(--rot)}
   .mit-opts label:has(input:checked){border-color:var(--rot);background:#FFF1F1}
-  .liebe img{height:54px;width:auto;margin:0 auto}
   .about-foto{border-radius:24px;overflow:hidden;border:6px solid var(--gelb);box-shadow:0 18px 50px rgba(0,0,0,.12);max-height:640px}
   .about-foto img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
   .cards{grid-template-columns:repeat(4,1fr)!important;gap:18px!important}
@@ -246,7 +245,6 @@
       </div>
     </div>
   </section>
-  <div class="liebe"><img src="img/villachliebe.png" alt="#villachliebe"></div>
 
   <!-- ÜBER MICH -->
   <section id="ueber-mich">
@@ -255,7 +253,7 @@
         <span class="eyebrow">Über mich</span>
         <h2>Verwurzelt. Vor Ort. Ansprechbar.</h2>
         <p class="lead">Durch meine Verwurzelung in Manhattan weiß ich genau, was gebraucht wird – und das bringe ich in den Gemeinderat.</p>
-        <p style="margin-top:20px">Villach ist meine Herzensstadt. Hier lebe ich gerne – und hier will ich etwas verändern. Gemeinsam mit Bürgermeister Günther Albel und dem Team der SPÖ Villach haben wir die Chance, viel zu bewirken und für jeden einzelnen Menschen in Villach etwas möglich zu machen.</p>
+        <p style="margin-top:20px">Villach ist meine Herzensstadt – und hier will ich etwas verändern. Gemeinsam mit Bürgermeister Günther Albel und dem Team der SPÖ Villach haben wir die Chance, viel zu bewirken und für jeden einzelnen Menschen in Villach etwas möglich zu machen.</p>
         <p>Politik beginnt für mich vor der Haustüre: bei Hausbesuchen, Pensionistennachmittagen und persönlichen Gesprächen. Als <b>Gemeinderat der Stadt Villach</b> – Mitglied der Ausschüsse für Nachhaltigkeit, für Stadt- und Verkehrsplanung sowie für Bauangelegenheiten – und als <b>Stadtteilvorsitzender der SPÖ Manhattan</b> bin ich direkt vor Ort und persönlich ansprechbar.</p>
         <p>Beruflich bin ich Angestellter beim SPÖ-Gemeinderatsklub Villach. Auch abseits der Politik engagiere ich mich gern: als Obmann des CHS-Elternvereins, eines Dachverbands entwicklungspolitischer Organisationen und eines Fanklubs, im Vorstand der Volkshilfe Villach und im Organisationsteam der „Manhattan Teifeln“. Und wenn es die Zeit erlaubt, bin ich leidenschaftlich gern mit dem Motorrad unterwegs.</p>
       </div>
@@ -357,7 +355,7 @@
   <section class="versprechen">
     <div class="wrap">
       <span class="eyebrow" style="color:var(--tinte)">Mein Versprechen</span>
-      <blockquote>Nicht nur reden.<br><span>Zuhören, kümmern und anpacken!</span></blockquote>
+      <blockquote>Nicht nur reden.<br><span>Sondern dranbleiben.</span></blockquote>
       <p>Ich kann nicht jedes Problem sofort lösen. Aber jedes Anliegen verdient Aufmerksamkeit, und ich setze mich dafür ein, dass etwas weitergeht.</p>
       <p class="sig">– Christopher Slug-Lindner</p>
     </div>
@@ -424,7 +422,7 @@
   <section id="mitmachen">
     <div class="wrap">
       <span class="eyebrow">Mitmachen</span>
-      <h2>Pack mit an!</h2>
+      <h2>Packen Sie mit an!</h2>
       <p class="lead">Gemeinsam bewegen wir mehr. Wenn Sie bei uns mitarbeiten möchten, melden Sie sich – jede helfende Hand zählt, egal wie viel Zeit Sie haben.</p>
       <form id="mitmach-form" onsubmit="return sendMit(event)" style="position:relative">
         <input type="text" class="honig" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
